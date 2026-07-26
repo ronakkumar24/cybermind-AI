@@ -1,0 +1,6 @@
+streamlit
+groq
+chromadb
+langchain-community
+pypdf
+sentence-transformers
