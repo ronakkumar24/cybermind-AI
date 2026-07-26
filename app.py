@@ -98,7 +98,7 @@ os.makedirs("docs", exist_ok=True)
 if "chat_history" not in st.session_state:
     st.session_state.chat_history = []
 if "api_key" not in st.session_state:
-    st.session_state.api_key = ""
+    st.session_state.api_key = st.secrets.get("GROQ_API_KEY","")
 
 # ── Groq call (general chat) ──────────────────────────────────
 GENERAL_PROMPT = """You are CyberMind, an expert AI assistant for a BCA cybersecurity student.
